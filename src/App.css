@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.appkadiv{
+    /* border: 1px solid white; */
+    height: 100%;
+    width: 50%;
+    padding-top: 8rem;
+    text-align: center;
+}
+h1{
+    margin-bottom: 2rem;
+}
+button{
+    height: 2rem;
+    font-size: large;
+    margin-right: 1rem;
+}
+
+
+#black{
+    background-color: black;
+    color: white;
+    border-color:black;
+    width: 4rem;
+}
+#green{
+    background-color: green;
+    color: white;
+    border-color: black;
+    width: 4rem;
+}
